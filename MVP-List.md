@@ -11,8 +11,8 @@ LazyPanda is a BoredPanda clone, which is a social media application that allows
 
 **3. Posts (2 days)**
 - Logged in users can add posts
-- Users can view posts
 - Logged in users can edit existing posts
+- Users can view posts
 
 **4. Votes (2 days)**
 - Logged in users can 'upvote' posts
