@@ -4,22 +4,22 @@ LazyPanda is a BoredPanda clone, which is a social media application that allows
 
 **1. Hosting on Heroku (2/8/21, 1 day)**
 
-**2. New account creation, login, and guest/demo login (2/10/21, 2 days)**
+**2. New account creation, login, and guest/demo login (2/9/21, 2 days)**
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
 - Users can't use certain features without logging in (adding posts, commenting, upvoting/downvoting)
 
-**3. Posts (2/12/21, 3 days)**
+**3. Posts (2/11/21, 3 days)**
 - Logged in users can add posts
 - Logged in users can edit existing posts
 - Users can view posts
 
-**4. Votes (2/15/21,2 days)**
+**4. Votes (2/14/21,2 days)**
 - Logged in users can 'upvote' posts
 - Logged in users can 'downvote' posts
 - The upvote count is displayed for each post
 
-**5. Comments (2/17/21, 2 days)**
+**5. Comments (2/16/21, 2 days)**
 - Users can comment on posts
 - Users can edit existing comments
 
