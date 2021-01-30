@@ -2,7 +2,7 @@
 
 LazyPanda is a Bored Panda clone, which is a social media application that allows users to post and share anything ranging from somber news articles to entertaining, cute animal pictures. Each post can be commented on, upvoted, and downvoted, by other users. 
 
-**1. Hosting on Heroku (1 day) **
+**1. Hosting on Heroku (1 day)**
 
 **2. New account creation, login, and guest/demo login (2 days)**
 - Users can sign up, sign in, log out
@@ -22,9 +22,9 @@ LazyPanda is a Bored Panda clone, which is a social media application that allow
 **5. Comments (2 days)**
 - Users can comment on posts
 
-* 6. Search Posts (1 day)
+**6. Search Posts (1 day)**
 - Logged in users can search for certain posts by post title
 
-* 7. Production README (1 day)
+**7. Production README (1 day)**
 
 
