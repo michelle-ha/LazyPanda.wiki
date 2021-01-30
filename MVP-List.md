@@ -2,27 +2,29 @@
 
 LazyPanda is a Bored Panda clone, which is a social media application that allows users to post and share anything ranging from somber news articles to entertaining, cute animal pictures. Each post can be commented on, upvoted, and downvoted, by other users. 
 
-**1. Hosting on Heroku (04/03/2018)**
+**1. Hosting on Heroku (1 day) **
 
-**2. New account creation, login, and guest/demo login (04/04/2018, 2 days)**
+**2. New account creation, login, and guest/demo login (2 days)**
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (creating chirps & likes)
+- Users can't use certain features without logging in (adding posts, commenting, upvoting/downvoting)
 
-**3. Chirps (04/06/2018, 2 days)**
-- Logged in users can create chirps
-- Users can view a list chirps
-- Logged in users can edit existing chirps
+**3. Posts (2 days)**
+- Logged in users can add posts
+- Users can view posts
+- Logged in users can edit existing posts
 
-**4. Likes (04/10/2018, 2 days)**
-- Logged in users can 'like' chirps
-- The like count is displayed for each chirp
+**4. Votes (2 days)**
+- Logged in users can 'upvote' posts
+- Logged in users can 'downvote' posts
+- The upvote count is displayed for each post
 
-**5. Dashboard and Profile (04/11/2018, 1 day)**
-- Users have a private dashboard of other user's chirps
-- Users have a public profile of their own chirps
+**5. Comments (2 days)**
+- Users can comment on posts
 
-6. Search Users (04/12/2018, 1 day)
-- Users can search for other users through text to see that user's profile
+* 6. Search Posts (1 day)
+- Logged in users can search for certain posts by post title
 
-7. Production README (04/13/2018, 0.5 days)
+* 7. Production README (1 day)
+
+
