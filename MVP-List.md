@@ -1,4 +1,4 @@
-### MVP List
+## MVP List
 
 LazyPanda is a Bored Panda clone, which is a social media application that allows users to post and share anything ranging from somber news articles to entertaining, cute animal pictures. Each post can be commented on, upvoted, and downvoted, by other users. 
 
