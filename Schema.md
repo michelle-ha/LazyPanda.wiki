@@ -14,19 +14,22 @@
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | body| string  | not null  |
-| user_id| integer|  not null, indexed, foreign key|
+| author_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+* author_id references users
+
 
 ### Sections
 | **column name** | **data type**  | **details**  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | body| string  | not null  |
-| user_id| integer|  not null, indexed, foreign key|
+| author_id| integer|  not null, indexed, foreign key|
 | post_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+* author_id references users
 * post_id references the post the section is tied to 
 
 ### Votes
@@ -47,11 +50,12 @@
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | body| string  | not null  |
-| user_id| integer|  not null, indexed, foreign key|
+| author_id| integer|  not null, indexed, foreign key|
 | post_id| integer|  indexed, foreign key|
 | section_id| integer|  indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
+* author_id references users
 * comment must be on either a post_id OR section_id
 
 
