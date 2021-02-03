@@ -48,7 +48,7 @@
       6: {
         id: 6,
         Body: "Haha! Couldn't stop laughing!",
-        sectionId: 4,
+        postId: 2,
         authorId: 21,
       }
     },
