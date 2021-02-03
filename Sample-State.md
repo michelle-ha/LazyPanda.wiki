@@ -1,6 +1,5 @@
 ```js
 
-EXAMPLE:
 {
   entities: {
     Posts: {
