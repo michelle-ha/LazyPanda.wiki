@@ -37,25 +37,20 @@
 | id  | integer  | not null, primary key  |
 | body| string  | not null  |
 | author_id| integer|  not null, indexed, foreign key|
-| post_id| integer|  indexed, foreign key|
-| section_id| integer|  indexed, foreign key|
+| post_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
 * author_id references users
-* comment must be on either a post_id OR section_id
 
 ### Votes
 | **column name** | **data type**  | **details**  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | user_id| integer|  not null, indexed, foreign key|
-| post_id| integer|  indexed, foreign key|
-| section_id| integer|  indexed, foreign key|
+| post_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
-* vote must be on either a post_id OR section_id
 * index on [:post_id, :user_id], unique: true 
-* index on [:section_id, :user_id], unique: true 
 
 
 
