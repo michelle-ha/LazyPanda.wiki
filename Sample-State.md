@@ -33,7 +33,7 @@
 
     Votes: {
       15: {
-        id: 15
+        id: 15,
         postId: 1,
         userId: 11,
       },
