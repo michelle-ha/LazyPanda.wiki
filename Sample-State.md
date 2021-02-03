@@ -31,6 +31,13 @@
       }
     },
 
+    Votes: {
+      15: {
+        id: 15
+        postId: 1,
+        userId: 11,
+      },
+
     Comments: {
       5: {
         id: 5,
