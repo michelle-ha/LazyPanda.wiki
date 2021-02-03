@@ -2,6 +2,7 @@
 
 {
   entities: {
+
     Posts: {
       1: {
         id: 1,
@@ -14,6 +15,7 @@
         authorId: 27,
       }
     },
+
     Sections: {
       3: {
         id: 3,
@@ -28,6 +30,7 @@
         authorId: 11,
       }
     },
+
     Comments: {
       5: {
         id: 5,
@@ -42,6 +45,7 @@
         authorId: 21,
       }
     },
+
     users: {
       11: {
         id: 1,
