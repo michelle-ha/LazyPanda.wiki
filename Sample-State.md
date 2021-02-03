@@ -37,7 +37,7 @@
       },
       6: {
         id: 6,
-        Body: "Haha! Couldn't stop laughing!"
+        Body: "Haha! Couldn't stop laughing!",
         sectionId: 4,
         authorId: 21,
       }
