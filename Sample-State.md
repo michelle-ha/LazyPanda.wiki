@@ -58,7 +58,7 @@
       21: {
         id: 21,
         email: "UglyBetty@yahoo.com",       
-      },
+      }
     },
   },
 
@@ -72,13 +72,10 @@
     postForm: ["Post body cannot be blank"],
     sectionForm: ["Section body cannot be blank"],
     commentForm: ["Comment body cannot be blank"],
-    votes: ["You cannot vote on the same post/section more than once"]
+    votes: ["You cannot vote on the same post/section more than once"],
   },
 
   session: { currentUserId: 1 }
 }
-
-
-
 
 ```
