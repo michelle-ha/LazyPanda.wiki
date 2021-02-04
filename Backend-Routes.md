@@ -11,7 +11,7 @@
 * POST /api/session - log in
 * DELETE /api/session - log out
 ### Posts
-* GET /api/posts- returns all posts
+* GET /api/posts- returns all posts (homepage)
 * GET /api/posts/:id - returns a post
 * POST /api/posts- creates a post
 * PATCH /api/posts/:id - edits a post
