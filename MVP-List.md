@@ -19,9 +19,8 @@ LazyPanda is a BoredPanda clone, which is a social media application that allows
 - Logged in users can add additional text blocks to existing posts
 
 **5. Votes (2/15/21,2 days)**
-- Logged in users can 'upvote' posts
-- Logged in users can 'downvote' posts
-- The upvote count is displayed for each post
+- Logged in users can vote for posts
+- The vote count is displayed for each post
 
 **6. Comments (2/17/21, 2 days)**
 - Logged in users can comment on posts
@@ -32,8 +31,9 @@ LazyPanda is a BoredPanda clone, which is a social media application that allows
 **Bonus. Search Posts (2/19/21, 1 day)**
 - Logged in users can search for posts by post title 
 
-**Bonus. Search Posts (2/19/21, 1 day)**
-- Logged in users can search for posts by post title 
+**Bonus. Add down-votes to posts (2/10/21, 1 day)**
+- Logged in users can 'downvote' posts
 
-**Bonus. Add votes/comments to sections (2/23/21, 4 days)**
+**Bonus. Add votes/comments to sections (2/23/21, 3 days)**
+
 
