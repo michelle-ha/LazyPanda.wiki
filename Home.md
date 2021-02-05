@@ -7,6 +7,7 @@ Welcome to the LazyPanda wiki!
 * [Schema](https://github.com/michelle-ha/LazyPanda/wiki/Schema)
 * [Sample State](https://github.com/michelle-ha/LazyPanda/wiki/Sample+State)
 * [Backend Routes](https://github.com/michelle-ha/LazyPanda/wiki/Backend+Routes)
+* [Frontend Routes](https://github.com/michelle-ha/LazyPanda/wiki/Frontend+Routes)
 
 
 
