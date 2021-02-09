@@ -2,7 +2,6 @@
 
 {
   entities: {
-
     Posts: {
       1: {
         id: 1,
@@ -15,7 +14,6 @@
         authorId: 27,
       }
     },
-
     Sections: {
       3: {
         id: 3,
@@ -30,14 +28,13 @@
         authorId: 11,
       }
     },
-
     Votes: {
       15: {
         id: 15,
         postId: 1,
         userId: 11,
       },
-
+    },
     Comments: {
       5: {
         id: 5,
@@ -52,7 +49,6 @@
         authorId: 21,
       }
     },
-
     users: {
       11: {
         id: 1,
@@ -72,12 +68,10 @@
       },
     },
   },
-
   ui: {
     loading: true/false,
     modal: true/false
   },
-
   errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Post body cannot be blank"],
@@ -85,7 +79,6 @@
     commentForm: ["Comment body cannot be blank"],
     votes: ["You cannot vote on the same post/section more than once"],
   },
-
   session: { currentUserId: 1 }
 }
 
