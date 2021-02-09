@@ -2,9 +2,9 @@
 
 * /
 > * posts, homepage
-* /:postId
+* /posts/:postId
 > * post show
-* /:postId/edit
+* /posts/:postId/edit
 > * post edit
 * /add-new-post/
 > * create a post
