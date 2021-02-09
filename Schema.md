@@ -3,6 +3,7 @@
 |---|---|---|
 | id  | integer  | not null, primary key  |
 | email  | string  |  not null, indexed, unique |
+| name | string  |  not null, indexed|
 | password_digest  |  string | not null  |
 | session_token  | string  | not null, indexed, unique  |
 | created_at  | datetime  | not null  |
@@ -12,7 +13,8 @@
 | **column name** | **data type**  | **details**  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-| body| string  | not null  |
+| title| string| not null  |
+| body| text| not null  |
 | author_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
 | updated_at  | datetime  | not null  |
@@ -23,7 +25,8 @@
 | **column name** | **data type**  | **details**  |
 |---|---|---|
 | id  | integer  | not null, primary key  |
-| body| string  | not null  |
+| title| string| not null  |
+| body| text| not null  |
 | author_id| integer|  not null, indexed, foreign key|
 | post_id| integer|  not null, indexed, foreign key|
 | created_at  | datetime  | not null  |
